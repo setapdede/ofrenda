@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="skull-container">
+            <img class="skull" src="resources/skull.png" onclick="speech1()">
+            <div class="speech">
+                <p id="speech1-txt">Todo el día he escuchado jazz. ¡Es mi música favorita! Aquí puede buscar toda la música que me ha encantado.</p>
+            </div>
+        </div>
+        <br><br>
+        <div class="box">
+            <div class="music-info">
+                <img class="music-img" src="resources/freddie.jpg">
+                <h2>Miles Davis - Freddie Freeloader</h2>
+                <audio controls>
+                    <source src="resources/freddie.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+        <br>
+        <div class="box">
+            <div class="music-info">
+                <img class="music-img" src="resources/favorite.jpg">
+                <h2>My Favorite Things - John Coltrane</h2>
+                <audio controls>
+                    <source src="resources/favorite.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+        <br><br>
+        <div class="skull-container">
+            <img class="skull" src="resources/skull.png" onclick="speech2()">
+            <div class="speech">
+                <p id="speech2-txt">Además mi amigo, Frederico puede tocar el trombón. ¡Siempre está divertido!</p>
+            </div>
+        </div>
+        <p style="text-align: center;"><img src="resources/trombon.png" style="width: 128px; height: auto;"></p>
+        <script>
+            function getRandomInt(max) {
+                return Math.floor(Math.random() * max);
+            }
+            function speech1(){
+                var audio = new Audio("resources/jazz1.mp3");
+                audio.play();
+            }
+            function speech2(){
+                var audio = new Audio("resources/jazz2.mp3");
+                audio.play();
+            }
+        </script>
+    </body>
+</html>

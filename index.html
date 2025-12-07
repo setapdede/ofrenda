@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="skull-container">
+            <img class="skull" src="resources/skull.png" onclick="speech()">
+            <div class="speech">
+                <p id="speech-txt">...</p>
+            </div>
+        </div>
+        <br><br>
+        <div class="table-container">
+            <a href="jazz.html"><img class="table" src="resources/jazz-table.png"></a>
+            <a href="art.html"><img class="table" src="resources/art-table.png"></a>
+            <a href="journal.html"><img class="table" src="resources/journal-table.png"></a>
+        </div>
+        <script>
+            function getRandomInt(max) {
+                return Math.floor(Math.random() * max);
+            }
+            function speech(){
+                const nro = getRandomInt(2);
+                const speech = document.getElementById("speech-txt");
+                if(nro===0){
+                    speech.textContent = "¡Hola amigo! ¿Qué tal, puede ayudarte?";
+                    var audio = new Audio("resources/ayudar.mp3");
+                    audio.play();
+                }
+                else if(nro===1){
+                    speech.textContent = "¡Hola amigo! ¡Hace clic abajo para empezar!";
+                    var audio = new Audio("resources/abajo.mp3");
+                    audio.play();
+                }
+            }
+        </script>
+    </body>
+</html>

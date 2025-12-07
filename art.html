@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="skull-container">
+            <img class="skull-no" src="resources/skull.png">
+            <div class="speech">
+                <p id="speech-txt">¡El arte está una buena representación que es la humanidad! Tengo muchos en mi galería.</p>
+            </div>
+        </div>
+        <br><br>
+        <p style="text-align: center;"><img src="resources/napoleon.avif" style="width: 512px; height: auto;"></p>
+        <div class="skull-container">
+            <img class="skull-no" src="resources/skull.png">
+            <div class="speech">
+                <p id="speech-txt">En esto foto, podemos ver a Napoleón muy triste porque el está en la Isla Santa Elena, y no en France.</p>
+            </div>
+        </div>
+        <br><br>
+        <p style="text-align: center;"><img src="resources/monalisa.webp" style="width: 512px; height: auto;"></p>
+        <div class="skull-container">
+            <img class="skull-no" src="resources/skull.png">
+            <div class="speech">
+                <p id="speech-txt">En esto foto, podemos ver a Napoleón muy triste porque el está en la Isla Santa Elena, y no en France.</p>
+            </div>
+        </div>
+        <script>
+            function getRandomInt(max) {
+                return Math.floor(Math.random() * max);
+            }
+            function speech(){
+                const nro = getRandomInt(2);
+                const speech = document.getElementById("speech-txt");
+                if(nro===0){
+                    speech.textContent = "¡Hola amigo! ¿Qué tal, puede ayudarte?";
+                    var audio = new Audio("resources/ayudar.mp3");
+                    audio.play();
+                }
+                else if(nro===1){
+                    speech.textContent = "¡Hola amigo! ¡Hace clic abajo para empezar!";
+                    var audio = new Audio("resources/abajo.mp3");
+                    audio.play();
+                }
+            }
+        </script>
+    </body>
+</html>
